@@ -20,7 +20,7 @@ class GameScene extends Phaser.Scene {
 
   // Fájlok előtöltése
   preload() {
-    this.load.image('player_ext', 'assets/player.png');
+    this.load.image('player_ext', 'assets/img/player.png');
     this.load.audio('pickup_ext', 'assets/pickup.wav');
     this.load.audio('hit_ext', 'assets/hit.wav');
     this.load.audio('portal_ext', 'assets/portal.wav');
@@ -93,8 +93,8 @@ class GameScene extends Phaser.Scene {
         : 'player_tex';
 
     this.player = this.physics.add.sprite(spawnX, spawnY, playerKey);
-    this.player.setDisplaySize(28, 28);
-    this.player.body.setSize(24, 24);
+    this.player.setDisplaySize(38, 38);
+    this.player.body.setSize(30, 30);
     this.player.setDrag(900);
     this.player.setMaxVelocity(250);
 
